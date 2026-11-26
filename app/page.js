@@ -414,16 +414,6 @@ function handleEdit() {
 
         </div>
 
-        {/* RESET */}
-
-        <button
-          type="button"
-          onClick={handleReset}
-          className="mt-3 w-full rounded-xl border border-red-500/30 bg-red-600/80 p-3 text-xs font-black text-white shadow-[0_0_12px_rgba(239,68,68,0.20)] transition hover:bg-red-500 active:scale-95"
-        >
-          ♻️ RESET DATA LAPORAN 🚮
-        </button>
-
       </section>
 
       {/* FOOTER */}
@@ -433,32 +423,6 @@ function handleEdit() {
   <p className="text-[9px] font-black tracking-wide text-slate-200">
     CREATED BY NAZMI_MIK
   </p>
-
-  <a
-  href={`https://wa.me/60149236577?text=${encodeURIComponent(
-    `Assalamualaikum, saya ${anggota} ingin memberikan cadangan untuk sistem laporan. `
-  )}`}
-  target="_blank"
-  rel="noopener noreferrer"
-  className="
-    mt-1
-    inline-flex
-    items-center
-    gap-1
-    rounded-lg
-    border
-    border-green-400/50
-    bg-green-1000
-    px-8
-    py-1.5
-    text-[9px]
-    font-black
-    text-green-500
-    active:scale-95
-  "
->
-  ☎️📱KOMEN @ CADANGAN⚙️🔨
-</a>
 
   <p className="mt-1 text-[8px] text-slate-1000">
     © 2026 SISTEM LAPORAN. ALL RIGHTS RESERVED.
