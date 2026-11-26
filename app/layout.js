@@ -12,6 +12,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const viewport = {
+  themeColor: "#0f172a",
+};
+
 export const metadata = {
   title: "Sistem Laporan KJL",
   description: "Sistem Laporan Jabatan Sekuriti",
