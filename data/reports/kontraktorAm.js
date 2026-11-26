@@ -72,7 +72,7 @@ export const kontraktorAm = {
     const senaraiAyatAsal = [
       // Ayat 1: Laporan kemasukan
       bilanganKontraktor || syarikat 
-        ? `Melaporkan kemasukan seramai x${bilanganKontraktor || 0} orang kontraktor dari syarikat ${syarikat || ""}. work permit (${permit || ""}).` 
+        ? `Melaporkan kemasukan seramai ${bilanganKontraktor || 0}X kontraktor dari syarikat ${syarikat || ""}. work permit (${permit || ""}).` 
         : "",
 
       // Ayat 2: Tujuan kerja
