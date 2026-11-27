@@ -5,7 +5,7 @@ import { zones } from "../data/zones";
 import { stationShortNames } from "../data/zones";
 import { reports } from "../data/reports";
 import Form from "../components/reports/Form";
-import AutoRefresh from './AutoRefresh';
+export const dynamic = "force-dynamic";
 
 export default function Home() {
   const [anggota, setAnggota] = useState("");
@@ -306,7 +306,7 @@ function handleEdit() {
   <div >
 
     <label className="mb-2 block text-xs font-black tracking-wide text-blue-300">
-  SECURITY GUARD (TEST MODE)
+  SECURITY GUARD
     </label>
 
     <div className="relative">

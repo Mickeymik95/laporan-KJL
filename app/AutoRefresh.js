@@ -1,17 +1,17 @@
-'use client';
+"use client";
 
-import { useEffect } from 'react';
+import { useEffect } from "react";
 
 export default function AutoRefresh() {
   useEffect(() => {
-    // 10000 bermaksud 10,000 milisaat = 10 saat
+    // Tetapkan masa 30 saat (30,000 milisaat)
     const timer = setInterval(() => {
-      window.location.reload(); // Arahan untuk refresh page
-    }, 10000);
+      // Muat semula halaman secara paksa dan abaikan cache lama
+      window.location.href = window.location.href;
+    }, 30000);
 
-    // Hentikan timer jika pengguna keluar dari halaman ini
     return () => clearInterval(timer);
   }, []);
 
-  return null; // Tiada apa-apa yang akan dipaparkan di skrin
+  return null;
 }
