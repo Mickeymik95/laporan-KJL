@@ -27,6 +27,7 @@ masa,
 jenisLaporan,
 ringkasan,
 anggota,
+sg,
 }) {
 // =====================================
 // AUTO BULLET SETIAP KALI ENTER
@@ -57,7 +58,10 @@ LOKASI : STESEN ${station} (KJL)
 ${autoBullet(ringkasan)}
 
 ANGGOTA BERTUGAS :
-*${anggota}*
+${anggota}
+
+SECURITY GUARD :
+${sg || ""}
 
 *#TERUSKAN PERKARA BAIK*`;
 },

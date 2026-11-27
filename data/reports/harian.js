@@ -19,6 +19,7 @@ export const harian = {
     tarikh,
     masa,
     tambahan,
+    sg,
   }) {
     const laporanAsas = [
       `1. Lapor kawalan dan pemantauan di platform stesen *${station}* (KJL).`,
@@ -53,6 +54,9 @@ ${laporanAsas.join("\n")}
 
 ANGGOTA BERTUGAS :
 *${anggota}*
+
+SECURITY GUARD :
+${sg || ""}
 
 *#TERUSKAN PERKARA BAIK*`;
   },
