@@ -306,7 +306,7 @@ function handleEdit() {
   <div >
 
     <label className="mb-2 block text-xs font-black tracking-wide text-blue-300">
-  SECURITY GUARD
+  SECURITY GUARD (SEMENTARA)
     </label>
 
     <div className="relative">
