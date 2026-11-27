@@ -314,7 +314,7 @@ function handleEdit() {
       <textarea
   value={sg}
   onChange={(e) => setSg(e.target.value.toUpperCase())}
-  placeholder="ENTER JIKA SG LEBIH DARI 1"
+  placeholder="BIARKAN KOSONG JIKA TIADA SG"
   rows={1}
   className="relative min-h-[50px] w-full resize-none rounded-xl border border-blue-500/30 bg-slate-900 px-3 py-3 text-sm font-bold leading-6 text-white outline-none placeholder:text-slate-600 transition focus:border-blue-400 focus:ring-2 focus:ring-blue-400/30"
 />
