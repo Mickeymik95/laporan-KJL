@@ -6,7 +6,7 @@ export default function AutoRefresh() {
   useEffect(() => {
     const timer = setInterval(() => {
       window.location.href = window.location.href;
-    }, 300000);
+    }, 1800000);
 
     return () => clearInterval(timer);
   }, []);
