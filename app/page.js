@@ -242,41 +242,62 @@ function handleEdit() {
     <main className="mx-auto flex min-h-[100dvh] w-full max-w-md flex-col justify-center bg-slate-950 px-4 py-6 text-white">
 
       {/* HEADER */}
-
-      <section className="relative overflow-hidden rounded-2xl border border-blue-500/40 bg-slate-950 p-3 shadow-[0_0_22px_rgba(59,130,246,0.15)]">
-
+      <section className="relative overflow-hidden rounded-2xl bg- p-3 shadow-[0_0_22px_rgba(59,130,246,0.15)]">
         {/* GLOW */}
+        <div className="pointer-events-none absolute -bottom-10 -right-10 h-28 w-28 rounded-full bg-cyan-500/10 blur-3xl" />
 
-<div className="pointer-events-none absolute -bottom-10 -right-10 h-28 w-28 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="relative">
+          {/* TAJUK */}
+          <div className="relative">
+            <h1 className="text-center text-lg font-black tracking-wide text-blue-300 drop-shadow-[0_0_8px_rgba(59,130,246,0.8)]">
+              📰 FORMAT LAPORAN 👮
+            </h1>
+          </div>
 
-<div className="relative">
+          {/* SUBTAJUK */}
+          <div className="mt-2 flex items-center justify-center gap-2">
+            <span className="h-px w-7 bg-blue-500/40" />
+            <p className="text-[10px] font-bold tracking-[0.12em] text-slate-400">
+              🚆 KELANA JAYA LINE 🚉
+            </p>
+            <span className="h-px w-7 bg-blue-500/40" />
+          </div>
 
-  {/* TAJUK */}
+          {/* SELAWAT BERCAHAYA & BERGERAK */}
+                  {/* SELAWAT BERCAHAYA & BERSAMBUNG */}
+          <div className="mt-3 overflow-hidden rounded-xl py-1.5">
+            <div className="flex w-max animate-selawat-sambung hover:[animation-play-state:paused]">
+              
+              {/* Kumpulan 1 */}
+              <div dir="rtl" lang="ar" className="flex shrink-0 items-center">
+                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
+                  اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
+                </span>
+                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
+                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
+                MARI BERSELAWAT
+                </span>
+                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
+              </div>
 
-  <div className="relative">
-    <h1 className="text-center text-lg font-black tracking-wide text-blue-300 drop-shadow-[0_0_8px_rgba(59,130,246,0.8)]">
-      📰 FORMAT LAPORAN 👮
-    </h1>
-  </div>
+              {/* Kumpulan 2 (Duplikat untuk sambungan tanpa putus) */}
+              <div dir="rtl" lang="ar" aria-hidden="true" className="flex shrink-0 items-center">
+                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
+                  اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
+                </span>
+                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
+                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
+                MARI BERSELAWAT
+                </span>
+                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
+              </div>
 
+            </div>
+          </div>
 
-  {/* SUBTAJUK */}
-
-  <div className="mt-2 flex items-center justify-center gap-2">
-
-    <span className="h-px w-7 bg-blue-500/40" />
-
-    <p className="text-[10px] font-bold tracking-[0.12em] text-slate-400">
-      🚆 KELANA JAYA LINE 🚉
-    </p>
-
-    <span className="h-px w-7 bg-blue-500/40" />
-
-  </div>
-
-</div>
-
+        </div>
       </section>
+
 
       {/* PILIHAN */}
 

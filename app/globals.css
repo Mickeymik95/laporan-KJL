@@ -181,3 +181,26 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #475569;
 }
+/* =========================================
+   SELAWAT MARQUEE BERSAMBUNG (SEAMLESS)
+========================================= */
+@theme {
+  --animate-selawat-sambung: kiriKeKananSambung 16s linear infinite;
+
+  @keyframes kiriKeKananSambung {
+    0% {
+      transform: translateX(-50%);
+    }
+    100% {
+      transform: translateX(0%);
+    }
+  }
+}
+
+.selawat-glow-blue {
+  color: #e0f2fe;
+  text-shadow:
+    0 0 8px rgba(59, 130, 246, 0.9),
+    0 0 18px rgba(37, 99, 235, 0.8),
+    0 0 30px rgba(56, 189, 248, 0.6);
+}
