@@ -269,28 +269,44 @@ function handleEdit() {
             <div className="flex w-max animate-selawat-sambung hover:[animation-play-state:paused]">
               
               {/* Kumpulan 1 */}
-              <div dir="rtl" lang="ar" className="flex shrink-0 items-center">
-                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                  اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
-                </span>
-                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
-                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
-                </span>
-                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
-              </div>
+              <div dir="ltr" className="flex shrink-0 items-center">
+  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+  </span>
+
+  <span className="px-1 text-lg font-bold leading-relaxed">
+    🤗
+  </span>
+
+  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+  </span>
+
+  <span className="px-1 text-lg font-bold leading-relaxed">
+    🤗
+  </span>
+</div>
+
 
               {/* Kumpulan 2 (Duplikat untuk sambungan tanpa putus) */}
-              <div dir="rtl" lang="ar" aria-hidden="true" className="flex shrink-0 items-center">
-                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                  اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ
-                </span>
-                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
-                <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
-                </span>
-                <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
-              </div>
+              <div dir="ltr" className="flex shrink-0 items-center">
+  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+    NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+  </span>
+
+  <span className="px-1 text-lg font-bold leading-relaxed">
+    🤗
+  </span>
+
+  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+    NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+  </span>
+
+  <span className="px-1 text-lg font-bold leading-relaxed">
+    🤗
+  </span>
+</div>
+
 
             </div>
           </div>
