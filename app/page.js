@@ -270,7 +270,7 @@ function handleEdit() {
               
               {/* Kumpulan 1 */}
               <div dir="ltr" className="flex shrink-0 items-center">
-  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
      NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
   </span>
 
@@ -278,7 +278,7 @@ function handleEdit() {
     🤗
   </span>
 
-  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
      NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
   </span>
 
@@ -290,7 +290,7 @@ function handleEdit() {
 
               {/* Kumpulan 2 (Duplikat untuk sambungan tanpa putus) */}
               <div dir="ltr" className="flex shrink-0 items-center">
-  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
   </span>
 
@@ -298,7 +298,7 @@ function handleEdit() {
     🤗
   </span>
 
-  <span className="glow-red px-4 text-lg font-bold leading-relaxed">
+  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
   </span>
 
