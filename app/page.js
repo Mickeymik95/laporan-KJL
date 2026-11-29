@@ -265,7 +265,7 @@ function handleEdit() {
 
           {/* SELAWAT BERCAHAYA & BERGERAK */}
                   {/* SELAWAT BERCAHAYA & BERSAMBUNG */}
-          <div className="mt-3 overflow-hidden rounded-xl py-1.5">
+          <div className="mt-1 overflow-hidden rounded-xl py-1.5">
             <div className="flex w-max animate-selawat-sambung hover:[animation-play-state:paused]">
               
               {/* Kumpulan 1 */}
@@ -275,7 +275,7 @@ function handleEdit() {
                 </span>
                 <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
                 <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                MARI BERSELAWAT
+                أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
                 </span>
                 <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
               </div>
@@ -287,7 +287,7 @@ function handleEdit() {
                 </span>
                 <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
                 <span className="selawat-glow-blue px-0 text-lg font-bold leading-relaxed">
-                MARI BERSELAWAT
+                أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
                 </span>
                 <span className="selawat-glow-blue px-4 text-lg font-bold leading-relaxed">✦</span>
               </div>
