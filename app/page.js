@@ -279,7 +279,7 @@ function handleEdit() {
   </span>
 
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINUTES
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
@@ -299,7 +299,7 @@ function handleEdit() {
   </span>
 
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-    NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINIT
+    NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINUTES
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
