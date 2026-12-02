@@ -266,50 +266,79 @@ function handleEdit() {
           {/* SELAWAT BERCAHAYA & BERGERAK */}
                   {/* SELAWAT BERCAHAYA & BERSAMBUNG */}
           <div className="mt-1 overflow-hidden rounded-xl py-1.5">
-            <div className="flex w-max animate-selawat-sambung hover:[animation-play-state:paused]">
-              
-              {/* Kumpulan 1 */}
-              <div dir="ltr" className="flex shrink-0 items-center">
-  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-     Tren seterusnya akan tiba dalam 16 minit.
-  </span>
+          <div className="flex w-max animate-selawat-sambung hover:[animation-play-state:paused]">
 
-  <span className="px-1 text-lg font-bold leading-relaxed">
-    🚇
-  </span>
+  {/* Kumpulan 1 */}
+  <div dir="ltr" className="flex shrink-0 items-center">
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Tren seterusnya akan tiba dalam 16 minit.
+    </span>
 
-  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-     Next train within 17 minute(s)
-  </span>
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
 
-  <span className="px-1 text-lg font-bold leading-relaxed">
-    🚇
-  </span>
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Next train within 17 minute(s)
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Tren 4 koc ke GOMBAK
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Selamat datang ke Kelana Jaya line
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+  </div>
+
+  {/* Kumpulan 2 - Duplikat penuh */}
+  <div dir="ltr" aria-hidden="true" className="flex shrink-0 items-center">
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Tren seterusnya akan tiba dalam 16 minit.
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Next train within 17 minute(s)
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Tren 4 koc ke GOMBAK
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+
+    <span className="glow-red px-2 text-lg font-bold leading-relaxed">
+      Selamat datang ke Kelana Jaya line
+    </span>
+
+    <span className="px-1 text-lg font-bold leading-relaxed">
+      🚇
+    </span>
+  </div>
+
 </div>
-
-
-              {/* Kumpulan 2 (Duplikat untuk sambungan tanpa putus) */}
-              <div dir="ltr" className="flex shrink-0 items-center">
-  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-    Tren 4 koc ke GOMBAK
-  </span>
-
-  <span className="px-1 text-lg font-bold leading-relaxed">
-    🚇
-  </span>
-
-  <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-    Selamat datang ke Kelana Jaya line
-  </span>
-
-  <span className="px-1 text-lg font-bold leading-relaxed">
-    🚇
-  </span>
-</div>
-
-
-            </div>
-          </div>
 
         </div>
       </section>
