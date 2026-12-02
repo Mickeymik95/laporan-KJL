@@ -275,7 +275,7 @@ function handleEdit() {
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
-    🤗
+    🚇
   </span>
 
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
@@ -283,7 +283,7 @@ function handleEdit() {
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
-    😰
+    🚇
   </span>
 </div>
 
@@ -291,19 +291,19 @@ function handleEdit() {
               {/* Kumpulan 2 (Duplikat untuk sambungan tanpa putus) */}
               <div dir="ltr" className="flex shrink-0 items-center">
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-    WELCOME TO KELANA JAYA LINE
+    Tren 4 koc ke GOMBAK
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
-    🤗
+    🚇
   </span>
 
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-    NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINUTES
+    Selamat datang ke Kelana Jaya line
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
-    🤗
+    🚇
   </span>
 </div>
 
