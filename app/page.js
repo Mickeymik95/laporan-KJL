@@ -271,7 +271,7 @@ function handleEdit() {
               {/* Kumpulan 1 */}
               <div dir="ltr" className="flex shrink-0 items-center">
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-     WELCOME TO KELANA JAYA LINE
+     Tren seterusnya akan tiba dalam 16 minit.
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
@@ -279,11 +279,11 @@ function handleEdit() {
   </span>
 
   <span className="glow-red px-2 text-lg font-bold leading-relaxed">
-     NEXT TRAIN WILL BE ARRIVING WITHIN 100 MINUTES
+     Next train within 17 minute(s)
   </span>
 
   <span className="px-1 text-lg font-bold leading-relaxed">
-    🤗
+    😰
   </span>
 </div>
 
