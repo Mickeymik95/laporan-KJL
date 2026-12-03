@@ -55,8 +55,8 @@ ${laporanAsas.join("\n")}
 ANGGOTA BERTUGAS :
 *${anggota}*
 
-SECURITY GUARD :
-${sg || ""}
+${sg?.trim() ? `SECURITY GUARD :
+${sg.trim()}` : ""}
 
 *#TERUSKAN PERKARA BAIK*`;
   },
