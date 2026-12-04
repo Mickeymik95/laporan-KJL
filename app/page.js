@@ -302,7 +302,7 @@ function handleEdit() {
   </div>
 
   {/* Kumpulan 2 - Duplikat penuh */}
-  <div dir="ltr" aria-hidden="true" className="flex shrink-0 items-center">
+ <div dir="ltr" className="flex shrink-0 items-center">
     <span className="glow-red px-2 text-lg font-bold leading-relaxed">
       Tren seterusnya akan tiba dalam 16 minit.
     </span>
