@@ -2,10 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { zones } from "../data/zones";
-import { stationShortNames } from "../data/zones";
 import { reports } from "../data/reports";
 import Form from "../components/reports/Form";
-export const dynamic = "force-dynamic";
 
 export default function Home() {
   const [anggota, setAnggota] = useState("");
@@ -338,8 +336,8 @@ function handleEdit() {
     </span>
   </div>
 
-</div>
-
+        </div>
+        </div>
         </div>
       </section>
 
