@@ -59,10 +59,10 @@ ${autoBullet(ringkasan)}
 
 ANGGOTA BERTUGAS :
 ${anggota}
-
+${sg?.trim() ? `
 SECURITY GUARD :
-${sg || ""}
-
+*${sg.trim()}*
+` : ""}
 *#TERUSKAN PERKARA BAIK*`;
 },
 };
