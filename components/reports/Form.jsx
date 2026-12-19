@@ -1,11 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-
 export default function Form({
   report,
-  station,
-  anggota,
   savedData,
   onClose,
   onSave,
@@ -132,6 +129,21 @@ export default function Form({
       formData[field.name] !== undefined
         ? formData[field.name]
         : "";
+
+    /* =====================================
+   TVM LIST
+===================================== */
+
+if (field.type === "tvm-list") {
+  return (
+    <TvmList
+      value={Array.isArray(value) ? value : []}
+      onChange={(newValue) =>
+        handleChange(field.name, newValue)
+      }
+    />
+  );
+}
 
     /* =====================================
        TEXTAREA
