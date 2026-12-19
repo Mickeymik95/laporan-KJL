@@ -487,7 +487,7 @@ function handleEdit() {
             onClick={handleEdit}
             className="flex-1 rounded-xl border border-blue-400/30 bg-blue-600 p-3 text-xs font-black text-white shadow-[0_0_12px_rgba(59,130,246,0.20)] transition hover:bg-blue-500 active:scale-95"
           >
-            ✏️ EDIT
+            ✏️ EDIT LAPORAN
           </button>
 
           {/* SEND COPY */}

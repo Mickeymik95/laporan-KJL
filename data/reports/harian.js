@@ -53,10 +53,10 @@ LOKASI : STESEN LRT *${station}* (KJL)
 ${laporanAsas.join("\n")}
 
 ANGGOTA BERTUGAS :
-${anggota}
+*${anggota}*
 ${sg?.trim() ? `
 SECURITY GUARD :
-${sg.trim()}
+*${sg.trim()}*
 ` : ""}
 *#TERUSKAN PERKARA BAIK*`;
   },
