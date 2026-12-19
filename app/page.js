@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { zones } from "../data/zones";
-import { reports } from "../data/reports";
+import { reports } from "@/data/reports";
 import Form from "../components/reports/Form";
+import { SENARAI_PENYELIA } from "@/data/penyelia";
 
 export default function Home() {
   const [anggota, setAnggota] = useState("");
